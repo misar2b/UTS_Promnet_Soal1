@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>My Portfolio - Misar</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+    />
+    <style>
+      body {
+        scroll-behavior: smooth;
+      }
+
+      section {
+        scroll-margin-top: 70px;
+      }
+
+      .hero-img {
+        border-radius: 50%;
+        width: 200px;
+        height: 200px;
+        object-fit: cover;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+      }
+
+      footer {
+        background-color: #f8f9fa;
+      }
+
+      .nav-link:hover {
+        color: #0d6efd;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- NAVBAR START -->
+    <nav class="navbar navbar-expand-lg bg-white border-bottom fixed-top">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="#">My Portofolio</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+          aria-controls="navbarNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+            <li class="nav-item"><a class="nav-link" href="#hero">About</a></li>
+            <li class="nav-item">
+              <a class="nav-link" href="#projects">Projects</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#contact">Contact</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <!-- NAVBAR END -->
+
+    <!-- HERO SECTION START -->
+    <section
+      id="hero"
+      class="p-5 text-center bg-success text-white font-monospace"
+    >
+      <div class="container py-5">
+        <img src="img/profil.jpg" alt="Profile" class="hero-img mb-3" />
+        <h1 class="fw-bold">Misar</h1>
+        <p class="lead text-white">Mahasiswa | Atlet | Debaters</p>
+      </div>
+    </section>
+    <!-- HERO SECTION END -->
+
+    <!-- ABOUT ME SECTION START -->
+    <section id="about" class="p-5 font-monospace">
+      <div class="container">
+        <h2 class="fw-bold text-center mb-4">About Me</h2>
+        <div class="row justify-content-center">
+          <div class="col-md-8 text-center">
+            <p class="fs-5">
+              Halo! Saya Misar, seorang mahasiswa Universitas Pendidikan
+              Indonesia Kampus Purwakarta yang sedang menempuh pendidikan di
+              jurusan Pendidikan Sistem dan Teknologi Informasi. Selain fokus
+              pada studi, saya juga aktif sebagai atlet di cabang olahraga
+              futsal dan voli, serta berpartisipasi dalam kegiatan debat. Saya
+              memiliki minat yang besar dalam publik speaking dan selalu
+              berusaha mengembangkan kemampuan komunikasi saya dan minat dalam
+              meningkatkan pemahaman saya tentang teknologi. Melalui portofolio
+              ini, saya ingin berbagi beberapa proyek yang telah saya kerjakan
+              serta memberikan gambaran tentang siapa saya di dunia akademis.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- ABOUT ME SECTION END -->
+
+    <!-- PROJECTS SECTION START -->
+    <section id="projects" class="p-5 bg-success font-monospace">
+      <div class="container">
+        <h2 class="fw-bold text-center mb-5">Projects</h2>
+        <div class="row row-cols-1 row-cols-md-3 g-4">
+          <div class="col">
+            <div class="card h-100">
+              <img
+                src="img/Smart Attendance Card.jpg"
+                class="card-img-top"
+                alt="Project 1"
+              />
+              <div class="card-body">
+                <h5 class="card-title fw-bold">Smart Attendance Card</h5>
+                <p class="card-text">
+                  Proyek pembuatan Prototype Sistem Informasi sebagai projek
+                  akhir dari mata kuliah Pengantar PSTI. Menggunakan QR Code
+                  untuk absensi mahasiswa. Sistem ini menggantikan proses
+                  absensi manual dan pengelolaan data kehadiran dengan
+                  pendekatan digital berbasis QR Code. Saat hadir di kelas atau
+                  kegiatan tertentu, mahasiswa cukup melakukan pemindaian QR
+                  Code menggunakan perangkat yang terhubung ke sistem (misalnya
+                  smartphone atau perangkat pemindai di kelas). Data hasil
+                  pemindaian kemudian secara otomatis tercatat dalam basis data
+                  sistem, lengkap dengan waktu, tanggal, dan identitas
+                  mahasiswa.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="col">
+            <div class="card h-100">
+              <img
+                src="img/Mini_Projek.jpeg"
+                class="card-img-top"
+                alt="Project 2"
+              />
+              <div class="card-body">
+                <h5 class="card-title fw-bold">Mini Projek Kakak Tingkat</h5>
+                <p class="card-text">
+                  Program Jumlah Kata merupakan mini project yang dibuat
+                  berdasarkan permintaan dari kakak tingkat sebagai bagian dari
+                  latihan pemrograman dasar. Program ini dibuat menggunakan
+                  bahasa pemrograman C dengan tujuan untuk melatih kemampuan
+                  dalam pengolahan string, penggunaan perulangan, serta logika
+                  pemrosesan teks. Program ini berfungsi untuk menghitung jumlah
+                  kata dalam sebuah teks yang diinput oleh pengguna. Melalui
+                  pendekatan sederhana namun efektif, sistem akan membaca
+                  seluruh karakter dalam teks, kemudian mengenali pemisah antar
+                  kata seperti spasi atau tanda baca untuk menentukan jumlah
+                  kata yang valid. Fitur Utama: 1. Input Teks dari Pengguna 2.
+                  Proses Perhitungan Kata. 3. Output Hasil, setelah proses
+                  selesai, program menampilkan total jumlah kata yang ditemukan
+                  pada teks.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="col">
+            <div class="card h-100">
+              <img
+                src="img/Prototype-Wawancara.jpg"
+                class="card-img-top"
+                alt="Project 3"
+              />
+              <div class="card-body">
+                <h5 class="card-title fw-bold">Prototype Projek Wawancara</h5>
+                <p class="card-text">
+                  Projek prototype dengan alat bahan ajar berupa scrapbook yang
+                  kreatif dengan elemen 3D. Scrapbook dirancang untuk menjaid
+                  alat ajar yang menarik, lalu isi dari scrapbook ini adalah
+                  hasil wawancara tokoh masyarakat yang berperan penting dalam
+                  penanganan radikalisme dan hoaks yaitu Ibu Polwan di Polres
+                  Purwakarta. Scrapbook ini berisi informasi penting yang
+                  diperoleh dari wawancara, disajikan dengan cara yang
+                  interaktif dan visual menarik untuk memudahkan pemahaman
+                  pembaca.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- PROJECTS SECTION END -->
+
+    <!-- CONTACT SECTION START -->
+    <section
+      id="contact"
+      class="p-5"
+      style="font-family: 'Courier New', Courier, monospace"
+    >
+      <div class="container">
+        <h2 class="fw-bold text-center mb-5">Contact Me</h2>
+        <div class="row g-5 align-items-center">
+          <!-- FORM -->
+          <div class="col-md-6 FON">
+            <form id="contactForm" onsubmit="return validateForm()">
+              <div class="mb-3">
+                <label for="name" class="form-label">Nama</label>
+                <input
+                  type="text"
+                  class="form-control"
+                  id="name"
+                  placeholder="Masukkan nama"
+                />
+              </div>
+              <div class="mb-3">
+                <label for="email" class="form-label">Email</label>
+                <input
+                  type="email"
+                  class="form-control"
+                  id="email"
+                  placeholder="Masukkan email"
+                />
+              </div>
+              <div class="mb-3">
+                <label for="message" class="form-label">Pesan</label>
+                <textarea
+                  class="form-control"
+                  id="message"
+                  rows="3"
+                  placeholder="Tulis pesan Anda..."
+                ></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary">Kirim</button>
+            </form>
+          </div>
+
+          <!-- VIDEO -->
+          <div class="col-md-6 text-center">
+            <iframe
+              width="560"
+              height="315"
+              src="https://www.youtube.com/embed/Kb_N6E9f7ms?si=26cYUTFZ8vq7x2eT"
+              title="YouTube video player"
+              frameborder="0"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              referrerpolicy="strict-origin-when-cross-origin"
+              allowfullscreen
+            ></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- CONTACT SECTION END -->
+
+    <!-- FOOTER START -->
+    <footer
+      class="p-4 text-center"
+      style="font-family: 'Courier New', Courier, monospace"
+    >
+      <div class="mb-2">
+        <a
+          href="https://www.instagram.com/misarrr_r?igsh=MTl5Z2FxejVmMWJkNA=="
+          target="_blank"
+          class="text-dark mx-2"
+        >
+          <i class="bi bi-instagram h4"></i>
+        </a>
+        <a href="https://facebook.com" target="_blank" class="text-dark mx-2">
+          <i class="bi bi-facebook h4"></i>
+        </a>
+        <a
+          href="https://www.linkedin.com/in/misar-misar-401a29308/"
+          target="_blank"
+          class="text-dark mx-2"
+        >
+          <i class="bi bi-linkedin h4"></i>
+        </a>
+      </div>
+      <p class="text-muted mb-0">© 2025 Misar | Student</p>
+    </footer>
+    <!-- FOOTER END -->
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script>
+      function validateForm() {
+        const name = document.getElementById("name").value.trim();
+        const email = document.getElementById("email").value.trim();
+        const message = document.getElementById("message").value.trim();
+
+        if (!name || !email || !message) {
+          alert("Semua form harus diisi terlebih dahulu!");
+          return false;
+        }
+        alert("Form berhasil dikirim!");
+        return true;
+      }
+    </script>
+  </body>
+</html>
